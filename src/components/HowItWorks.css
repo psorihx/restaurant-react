@@ -1,0 +1,77 @@
+.how-it-works {
+  padding: 5rem;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.how-it-works-header {
+  margin-bottom: 4rem;
+}
+
+.how-it-works-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #1a1a1a;
+  margin-bottom: 1.5rem;
+}
+
+.how-it-works-subtitle {
+  font-size: 1rem;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.how-it-works-steps {
+  display: flex;
+  justify-content: space-around;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.step-card {
+  text-align: center;
+  max-width: 320px;
+}
+
+.step-number-container {
+  margin-bottom: 1.5rem;
+  display: inline-block;
+  position: relative;
+}
+
+.step-number {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: #fff1eb;
+  color: #ff4d00;
+  font-size: 1.5rem;
+  font-weight: 700;
+  border: 2px solid #ff4d00;
+}
+
+.step-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 1rem;
+}
+
+.step-description {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+@media (max-width: 1024px) {
+  .how-it-works-steps {
+    flex-direction: column;
+    align-items: center;
+  }
+}
